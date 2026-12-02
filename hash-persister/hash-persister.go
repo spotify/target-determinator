@@ -889,6 +889,7 @@ func resolveConfig(flags hashPersisterFlags) (*config, error) {
 		EnforceCleanRepo:                       flags.commonFlags.EnforceCleanRepo == cli.EnforceClean,
 		QueryBackend:                           *flags.commonFlags.QueryBackend,
 		RuleClassFingerprints:                  []pkg.RuleClassFingerprint(*flags.commonFlags.RuleClassFingerprints),
+		OpaqueInputRepositories:                []string(*flags.commonFlags.OpaqueInputRepositories),
 		HashDebug:                              flags.commonFlags.HashDebug,
 	}
 
